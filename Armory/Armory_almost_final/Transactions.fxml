@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="450.0" prefWidth="600.0" spacing="10.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Armory.TransactionHistoryController">
+   <children>
+      <!-- Header -->
+      <HBox alignment="CENTER_LEFT" spacing="20.0" style="-fx-background-color: linear-gradient(to right, #28a745, #20c997);">
+         <children>
+            <Label text="Transaction History">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <Button mnemonicParsing="false" onAction="#removeTransaction" prefHeight="33.0" prefWidth="80.0" style="-fx-background-color: #e74c3c;" text="Delete">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font></Button>
+         </children>
+      </HBox>
+
+      <!-- Transaction Table -->
+      <TableView fx:id="transactionTable" VBox.vgrow="ALWAYS">
+         <columns>
+            <TableColumn fx:id="idColumn" prefWidth="50.0" text="ID" />
+            <TableColumn fx:id="typeColumn" prefWidth="70.0" text="Type" />
+            <TableColumn fx:id="shopIdColumn" prefWidth="70.0" text="Shop ID" />
+            <TableColumn fx:id="productIdColumn" prefWidth="80.0" text="Product ID" />
+            <TableColumn fx:id="quantityColumn" prefWidth="70.0" text="Quantity" />
+            <TableColumn fx:id="amountColumn" prefWidth="80.0" text="Amount" />
+            <TableColumn fx:id="timeColumn" prefWidth="120.0" text="Time" />
+         </columns>
+         <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+         </columnResizePolicy>
+      </TableView>
+   </children>
+</VBox>

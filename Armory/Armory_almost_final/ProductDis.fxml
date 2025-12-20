@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: #f8f9fa;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Armory.DetailsController">
+   <children>
+      <!-- Header -->
+      <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="80.0" prefWidth="800.0" style="-fx-background-color: #343a40;">
+         <children>
+            <Label alignment="CENTER" layoutX="0.0" layoutY="20.0" prefHeight="40.0" prefWidth="800.0" text="Product Details &amp; Inventory" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+
+      <!-- Product Information Panel -->
+      <AnchorPane layoutX="40.0" layoutY="110.0" prefHeight="350.0" prefWidth="350.0" style="-fx-background-color: white; -fx-border-color: #dee2e6; -fx-border-width: 2;">
+         <children>
+            <Label layoutX="15.0" layoutY="15.0" text="Product Information" textFill="#495057">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            
+            <!-- Product ID -->
+            <Label layoutX="25.0" layoutY="55.0" text="Product ID:" textFill="#6c757d">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="ProductIDshow" alignment="CENTER" layoutX="130.0" layoutY="50.0" prefHeight="30.0" prefWidth="190.0" style="-fx-background-color: #e9ecef; -fx-border-color: #ced4da; -fx-border-width: 1;" text="Label" textFill="#495057">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            
+            <!-- Product Name -->
+            <Label layoutX="25.0" layoutY="95.0" text="Name:" textFill="#6c757d">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="nameShow" alignment="CENTER" layoutX="130.0" layoutY="90.0" prefHeight="30.0" prefWidth="190.0" style="-fx-background-color: #e9ecef; -fx-border-color: #ced4da; -fx-border-width: 1;" text="Label" textFill="#495057">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            
+            <!-- Category -->
+            <Label layoutX="25.0" layoutY="135.0" text="Category:" textFill="#6c757d">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="categoryShow" alignment="CENTER" layoutX="130.0" layoutY="130.0" prefHeight="30.0" prefWidth="190.0" style="-fx-background-color: #e9ecef; -fx-border-color: #ced4da; -fx-border-width: 1;" text="Label" textFill="#495057">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            
+            <!-- Purchase Price -->
+            <Label layoutX="25.0" layoutY="175.0" text="Purchase Price:" textFill="#6c757d">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="purchasePriceShow" alignment="CENTER" layoutX="130.0" layoutY="170.0" prefHeight="30.0" prefWidth="190.0" style="-fx-background-color: #fff3cd; -fx-border-color: #ffeaa7; -fx-border-width: 1;" text="Label" textFill="#856404">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            
+            <!-- Selling Price -->
+            <Label layoutX="25.0" layoutY="215.0" text="Selling Price:" textFill="#6c757d">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="sellingPriceShow" alignment="CENTER" layoutX="130.0" layoutY="210.0" prefHeight="30.0" prefWidth="190.0" style="-fx-background-color: #d1ecf1; -fx-border-color: #bee5eb; -fx-border-width: 1;" text="Label" textFill="#0c5460">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            
+            <!-- Quantity -->
+            <Label layoutX="25.0" layoutY="255.0" text="Quantity:" textFill="#6c757d">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="quantityShow" alignment="CENTER" layoutX="130.0" layoutY="250.0" prefHeight="30.0" prefWidth="190.0" style="-fx-background-color: #d4edda; -fx-border-color: #c3e6cb; -fx-border-width: 1;" text="Label" textFill="#155724">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      
+      <!-- Product Image Panel -->
+      <AnchorPane layoutX="410.0" layoutY="110.0" prefHeight="350.0" prefWidth="350.0" style="-fx-background-color: white; -fx-border-color: #dee2e6; -fx-border-width: 2;">
+         <children>
+            <Label alignment="CENTER" layoutX="0.0" layoutY="15.0" prefWidth="350.0" text="Product Image" textFill="#495057">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            
+            <ImageView fx:id="productImage" fitHeight="280.0" fitWidth="320.0" layoutX="15.0" layoutY="50.0" pickOnBounds="true" preserveRatio="true" style="-fx-border-color: #dee2e6; -fx-border-width: 2;">
+               <image>
+                  <Image url="@Unknown.jpg" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+
+      <!-- Inventory Management Panel -->
+      <AnchorPane layoutX="40.0" layoutY="490.0" prefHeight="80.0" prefWidth="720.0" style="-fx-background-color: white; -fx-border-color: #28a745; -fx-border-width: 3;">
+         <children>
+            <Label layoutX="20.0" layoutY="10.0" text="Inventory Management" textFill="#28a745">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            
+            <Label layoutX="20.0" layoutY="35.0" text="Add Stock:" textFill="#495057">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            
+            <TextField fx:id="Production" layoutX="100.0" layoutY="30.0" prefHeight="30.0" prefWidth="80.0" promptText="Enter qty" style="-fx-border-color: #ced4da; -fx-border-width: 2; -fx-font-size: 14px;" />
+            
+            <Button layoutX="200.0" layoutY="25.0" mnemonicParsing="false" onAction="#Produce" prefHeight="35.0" prefWidth="140.0" style="-fx-background-color: #28a745; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px;" text="Add to Inventory">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+            
+            <Button layoutX="600.0" layoutY="25.0" mnemonicParsing="false" text="Refresh" prefHeight="35.0" prefWidth="100.0" style="-fx-background-color: #17a2b8; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px;">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

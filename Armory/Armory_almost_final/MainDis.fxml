@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="650.0" prefWidth="750.0" style="-fx-background-color: #f5f5f5;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Armory.MainDisplayProduct">
+   <children>
+      <!-- Header Section -->
+      <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="100.0" prefWidth="750.0" style="-fx-background-color: #2c3e50;">
+         <children>
+            <Label alignment="CENTER" layoutX="0.0" layoutY="20.0" prefHeight="40.0" prefWidth="750.0" text="Owner Dashboard" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="28.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" layoutX="0.0" layoutY="60.0" prefHeight="25.0" prefWidth="750.0" text="Manage your products and view analytics" textFill="#bdc3c7">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+
+      <!-- Product Management Section -->
+      <VBox layoutX="40.0" layoutY="130.0" prefWidth="670.0" spacing="15.0">
+         <children>
+            <Label text="Product Management" textFill="#2c3e50">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            
+            <HBox alignment="CENTER_LEFT" spacing="20.0">
+               <children>
+                  <ComboBox fx:id="productComboBox" prefHeight="40.0" prefWidth="280.0" promptText="Select a product" style="-fx-background-color: white; -fx-border-color: #95a5a6; -fx-border-width: 2; -fx-font-size: 14px;" />
+                  
+                  <Button mnemonicParsing="false" onAction="#display" prefHeight="40.0" prefWidth="120.0" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px;" text="Load Product" />
+                  
+                  <Button mnemonicParsing="false" onAction="#orders" prefHeight="40.0" prefWidth="160.0" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px;" text="Pending Orders" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+
+      <!-- Analytics Section -->
+      <VBox layoutX="40.0" layoutY="240.0" prefWidth="670.0" spacing="10.0">
+         <children>
+            <Label text="Analytics &amp; Reports" textFill="#2c3e50">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            
+            <TextArea fx:id="profitReport" prefHeight="300.0" prefWidth="670.0" style="-fx-background-color: white; -fx-border-color: #95a5a6; -fx-border-width: 2; -fx-font-size: 13px; -fx-text-fill: #2c3e50;" />
+         </children>
+      </VBox>
+
+      <!-- Footer Section -->
+      <AnchorPane layoutX="0.0" layoutY="580.0" prefHeight="70.0" prefWidth="750.0" style="-fx-background-color: #ecf0f1; -fx-border-color: #bdc3c7; -fx-border-width: 2 0 0 0;">
+         <children>
+            <Button layoutX="50.0" layoutY="12.5" mnemonicParsing="false" onAction="#chats" prefHeight="45.0" prefWidth="130.0" style="-fx-background-color: #9b59b6; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px;" text="Chat Room" />
+            
+            <Button layoutX="570.0" layoutY="12.5" mnemonicParsing="false" onAction="#logout" prefHeight="45.0" prefWidth="120.0" style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px;" text="Log Out" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

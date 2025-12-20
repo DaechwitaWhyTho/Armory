@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.FontWeight?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="400.0" minWidth="600.0" prefHeight="450.0" prefWidth="650.0" spacing="20.0" style="-fx-background-color: linear-gradient(to bottom, #f8f9fa, #e9ecef); -fx-background-radius: 15; -fx-border-radius: 15; -fx-border-color: #dee2e6; -fx-border-width: 1;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Armory.ShopChatController">
+   <children>
+      <!-- Header Section -->
+      <VBox alignment="CENTER" spacing="5.0">
+         <VBox.margin>
+            <Insets top="20.0" />
+         </VBox.margin>
+         <children>
+            <Label fx:id="labelForShop" alignment="CENTER" text="Shop Chat" textFill="#2c3e50" VBox.vgrow="NEVER">
+               <font>
+                  <Font name="System Bold" size="28.0" />
+               </font>
+               <effect>
+                  <DropShadow color="#00000020" radius="2.0" />
+               </effect>
+            </Label>
+            <Region prefHeight="2.0" style="-fx-background-color: linear-gradient(to right, transparent, #6c757d, transparent);" />
+         </children>
+      </VBox>
+
+      <!-- Chat Area Section -->
+      <VBox spacing="10.0" VBox.vgrow="ALWAYS">
+         <VBox.margin>
+            <Insets left="25.0" right="25.0" />
+         </VBox.margin>
+         <children>
+            <Label text="Conversation" textFill="#495057">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" style="-fx-background-color: transparent; -fx-border-color: #ced4da; -fx-border-radius: 10; -fx-background-radius: 10;" vbarPolicy="AS_NEEDED" VBox.vgrow="ALWAYS">
+               <content>
+                  <TextArea fx:id="textingOwner" editable="false" prefRowCount="8" promptText="Conversation history will appear here..." style="-fx-background-color: #ffffff; -fx-background-radius: 10; -fx-border-width: 0; -fx-text-fill: #343a40; -fx-prompt-text-fill: #6c757d;" wrapText="true">
+                     <font>
+                        <Font size="13.0" />
+                     </font>
+                  </TextArea>
+               </content>
+               <effect>
+                  <DropShadow color="#00000010" radius="3.0" />
+               </effect>
+            </ScrollPane>
+         </children>
+      </VBox>
+
+      <!-- Input Section -->
+      <VBox spacing="8.0">
+         <VBox.margin>
+            <Insets bottom="25.0" left="25.0" right="25.0" />
+         </VBox.margin>
+         <children>
+            <Label text="Send Message" textFill="#495057">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <HBox alignment="CENTER_LEFT" spacing="15.0">
+               <children>
+                  <TextField fx:id="messageInput" promptText="Type your message to the owner..." style="-fx-background-color: #ffffff; -fx-background-radius: 25; -fx-border-color: #ced4da; -fx-border-radius: 25; -fx-border-width: 1.5; -fx-padding: 10 15 10 15; -fx-text-fill: #343a40; -fx-prompt-text-fill: #6c757d; -fx-focus-color: #007bff; -fx-faint-focus-color: transparent;" HBox.hgrow="ALWAYS">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#00000008" radius="2.0" />
+                     </effect>
+                  </TextField>
+                  <Button mnemonicParsing="false" onAction="#sendMessageToOwner" prefHeight="45.0" prefWidth="100.0" style="-fx-background-color: linear-gradient(to bottom, #007bff, #0056b3); -fx-background-radius: 25; -fx-text-fill: white; -fx-border-width: 0; -fx-cursor: hand;" text="Send">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#0056b330" radius="4.0" />
+                     </effect>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+   <padding>
+      <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+   </padding>
+   <effect>
+      <DropShadow color="#00000020" radius="10.0" />
+   </effect>
+</VBox>

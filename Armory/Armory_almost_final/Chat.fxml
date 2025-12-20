@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="900.0" style="-fx-background-color: linear-gradient(to bottom, #667eea, #764ba2);" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Armory.ChatController">
+   <children>
+      <!-- Header Section -->
+      <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="80.0" prefWidth="900.0" style="-fx-background-color: rgba(255, 255, 255, 0.1); -fx-border-color: rgba(255, 255, 255, 0.2); -fx-border-width: 0 0 1 0;">
+         <children>
+            <Label alignment="CENTER" layoutX="0.0" layoutY="15.0" prefHeight="50.0" prefWidth="900.0" text="Client Communication Center" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="28.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+
+      <!-- Chat Container -->
+      <ScrollPane fitToWidth="true" layoutX="30.0" layoutY="100.0" prefHeight="570.0" prefWidth="840.0" style="-fx-background-color: transparent; -fx-border-color: transparent;">
+         <content>
+            <VBox spacing="20.0" style="-fx-background-color: transparent; -fx-padding: 10;">
+               <children>
+                  <!-- Client 1 Chat -->
+                  <VBox spacing="8.0" style="-fx-background-color: rgba(255, 255, 255, 0.95); -fx-background-radius: 15; -fx-padding: 20; -fx-border-color: rgba(255, 255, 255, 0.3); -fx-border-width: 1; -fx-border-radius: 15;">
+                     <children>
+                        <Label fx:id="client1" text="Client" textFill="#2c3e50">
+                           <font>
+                              <Font name="System Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <HBox alignment="CENTER_LEFT" spacing="10.0">
+                           <children>
+                              <TextArea fx:id="text1" prefHeight="60.0" prefWidth="720.0" promptText="Type your message here..." style="-fx-background-color: #f8f9fa; -fx-border-color: #ced4da; -fx-border-radius: 8; -fx-background-radius: 8; -fx-font-size: 14px;" wrapText="true" />
+                              <Button mnemonicParsing="false" onAction="#sendMessage1" prefHeight="40.0" prefWidth="80.0" style="-fx-background-color: #28a745; -fx-text-fill: white; -fx-background-radius: 8; -fx-font-weight: bold;" text="Send">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+
+                  <!-- Client 2 Chat -->
+                  <VBox spacing="8.0" style="-fx-background-color: rgba(255, 255, 255, 0.95); -fx-background-radius: 15; -fx-padding: 20; -fx-border-color: rgba(255, 255, 255, 0.3); -fx-border-width: 1; -fx-border-radius: 15;">
+                     <children>
+                        <Label fx:id="client2" text="Client" textFill="#2c3e50">
+                           <font>
+                              <Font name="System Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <HBox alignment="CENTER_LEFT" spacing="10.0">
+                           <children>
+                              <TextArea fx:id="text2" prefHeight="60.0" prefWidth="720.0" promptText="Type your message here..." style="-fx-background-color: #f8f9fa; -fx-border-color: #ced4da; -fx-border-radius: 8; -fx-background-radius: 8; -fx-font-size: 14px;" wrapText="true" />
+                              <Button mnemonicParsing="false" onAction="#sendMessage2" prefHeight="40.0" prefWidth="80.0" style="-fx-background-color: #007bff; -fx-text-fill: white; -fx-background-radius: 8; -fx-font-weight: bold;" text="Send">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+
+                  <!-- Client 3 Chat -->
+                  <VBox spacing="8.0" style="-fx-background-color: rgba(255, 255, 255, 0.95); -fx-background-radius: 15; -fx-padding: 20; -fx-border-color: rgba(255, 255, 255, 0.3); -fx-border-width: 1; -fx-border-radius: 15;">
+                     <children>
+                        <Label fx:id="client3" text="Client" textFill="#2c3e50">
+                           <font>
+                              <Font name="System Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <HBox alignment="CENTER_LEFT" spacing="10.0">
+                           <children>
+                              <TextArea fx:id="text3" prefHeight="60.0" prefWidth="720.0" promptText="Type your message here..." style="-fx-background-color: #f8f9fa; -fx-border-color: #ced4da; -fx-border-radius: 8; -fx-background-radius: 8; -fx-font-size: 14px;" wrapText="true" />
+                              <Button mnemonicParsing="false" onAction="#sendMessage3" prefHeight="40.0" prefWidth="80.0" style="-fx-background-color: #ffc107; -fx-text-fill: #212529; -fx-background-radius: 8; -fx-font-weight: bold;" text="Send">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+
+                  <!-- Client 4 Chat -->
+                  <VBox spacing="8.0" style="-fx-background-color: rgba(255, 255, 255, 0.95); -fx-background-radius: 15; -fx-padding: 20; -fx-border-color: rgba(255, 255, 255, 0.3); -fx-border-width: 1; -fx-border-radius: 15;">
+                     <children>
+                        <Label fx:id="client4" text="Client" textFill="#2c3e50">
+                           <font>
+                              <Font name="System Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <HBox alignment="CENTER_LEFT" spacing="10.0">
+                           <children>
+                              <TextArea fx:id="text4" prefHeight="60.0" prefWidth="720.0" promptText="Type your message here..." style="-fx-background-color: #f8f9fa; -fx-border-color: #ced4da; -fx-border-radius: 8; -fx-background-radius: 8; -fx-font-size: 14px;" wrapText="true" />
+                              <Button mnemonicParsing="false" onAction="#sendMessage4" prefHeight="40.0" prefWidth="80.0" style="-fx-background-color: #dc3545; -fx-text-fill: white; -fx-background-radius: 8; -fx-font-weight: bold;" text="Send">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+
+                  <!-- Client 5 Chat -->
+                  <VBox spacing="8.0" style="-fx-background-color: rgba(255, 255, 255, 0.95); -fx-background-radius: 15; -fx-padding: 20; -fx-border-color: rgba(255, 255, 255, 0.3); -fx-border-width: 1; -fx-border-radius: 15;">
+                     <children>
+                        <Label fx:id="client5" text="Client" textFill="#2c3e50">
+                           <font>
+                              <Font name="System Bold" size="16.0" />
+                           </font>
+                        </Label>
+                        <HBox alignment="CENTER_LEFT" spacing="10.0">
+                           <children>
+                              <TextArea fx:id="text5" prefHeight="60.0" prefWidth="720.0" promptText="Type your message here..." style="-fx-background-color: #f8f9fa; -fx-border-color: #ced4da; -fx-border-radius: 8; -fx-background-radius: 8; -fx-font-size: 14px;" wrapText="true" />
+                              <Button mnemonicParsing="false" onAction="#sendMessage5" prefHeight="40.0" prefWidth="80.0" style="-fx-background-color: #6f42c1; -fx-text-fill: white; -fx-background-radius: 8; -fx-font-weight: bold;" text="Send">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+   </children>
+</AnchorPane>
